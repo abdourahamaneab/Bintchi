@@ -1,18 +1,9 @@
-# projetuto
+Bintchi
 
-restaurant automatié , realiser par ida 
+Application mobile de commande pour restaurant, développée en Flutter (projet de Licence, ESMT, 2023).
 
-c etais pas facile mais je l ai fait 
+Fonctionnalités : inscription et connexion, catalogue de produits, fiche produit, panier, commande avec reçu, profil client.
 
-## Getting Started
+Stack : Flutter, Dart, Dio, Lottie
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Lancer : flutter pub get puis flutter run
